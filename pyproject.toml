@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resume-analyzer"
+version = "0.1.0"
+description = "LangGraph-based resume and job description analyzer"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "langgraph>=0.2",
+    "langchain-core>=0.3",
+    "langchain-google-genai>=2.0",
+    "tavily-python>=0.5",
+    "python-dotenv>=1.0",
+    "PyPDF2>=3.0",
+]
+
+[tool.setuptools]
+py-modules = []
